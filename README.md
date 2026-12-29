@@ -1,5 +1,11 @@
 # CURLING: FROSTLINE — LAST LIGHT
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/wizzmewon/frostline-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/wizzmewon/frostline-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
+Entered in [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125) on make.fun.
+
 Cinematic curling on a frozen lake at dusk, for desktop browser, fully offline.
 No people, no stadium: a low sun over a dark treeline, its reflection shimmering
 down cracked ice full of trapped bubbles, thin mist, and a house whose rings glow

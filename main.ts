@@ -35,4 +35,4 @@ writeFileSync(
     game_path_max_bytes: 1000,
   }),
 );
-console.log("FROSTLINE — LAST LIGHT: game/, screenshots/ and dossier.json written to", out);
+console.log("FROSTLINE — LAST LIGHT handed in: the lake, the house, the golden furrow ->", out);
