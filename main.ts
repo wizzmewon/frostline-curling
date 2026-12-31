@@ -1,4 +1,4 @@
-// CURLING: FROSTLINE — LAST LIGHT, entrypoint for make.fun's
+// CURLING: FROSTLINE — LAST LIGHT PRO, entrypoint for make.fun's
 // "Make the best curling game" bounty.
 //
 // The game is the static site under game/ (open game/index.html in desktop
@@ -35,4 +35,4 @@ writeFileSync(
     game_path_max_bytes: 1000,
   }),
 );
-console.log("FROSTLINE — LAST LIGHT handed in: the lake, the house, the golden furrow ->", out);
+console.log("FROSTLINE — LAST LIGHT PRO handed in: the lake, the house, the golden furrow ->", out);
